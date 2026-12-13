@@ -4,7 +4,7 @@
 Summary: a file & directory maintenance tool.
 Name: FDclone
 Version: 3.01j
-Release: 1
+Release: 2%{?dist}
 Group: System Environment/Shells
 URL: http://hp.vector.co.jp/authors/VA012337/soft/fd/index.html
 Source: FD-%{version}.tar.gz
